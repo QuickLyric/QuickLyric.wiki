@@ -32,7 +32,7 @@ Use JSoup if you're parsing from XML or HTML, use the built-in JSONObject classe
 
 If all works out well, you should return a new Lyrics object with *POSITIVE_FLAG* containing the artist, the title, the text, the source and, if possible, the website URL.
 
-If you get a connection error, return an empty Lyrics object with the *ERROR* flag
+If you get a connection or parsing error, return an empty Lyrics object with the *ERROR* flag
 
 If the provider doesn't have the lyrics for the song, return *NO_RESULT* if it's totally absent and *NEGATIVE_RESULT* if you can tell it's been removed from the database.
 
