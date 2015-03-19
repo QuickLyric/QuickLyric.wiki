@@ -35,3 +35,7 @@ If all works out well, you should return a new Lyrics object with *POSITIVE_FLAG
 If you get a connection error, return an empty Lyrics with the *ERROR* flag
 
 If the provider doesn't have the lyrics for the song, return NO_RESULT if it's totally absent and NEGATIVE_RESULT if it's been removed from the database.
+
+## When you're done
+
+Submit a pull request and I'll integrate it in the app as I see fit (either one of the main providers or as an option).
