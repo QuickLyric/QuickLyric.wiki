@@ -38,4 +38,4 @@ If the provider doesn't have the lyrics for the song, return NO_RESULT if it's t
 
 ## When you're done
 
-Submit a pull request and I'll integrate it in the app as I see fit (either one of the main providers or as an option).
+Submit a pull request and I'll integrate it in the app as I see fit (either as one of the main providers or as an option).
