@@ -12,4 +12,4 @@ And send it.
 
 Basically, all you have to do is use this:
 
-    startActivity(new Intent("com.geecko.QuickLyric.getLyrics").putExtra("TAG", new String[]{"Daft Punk", "Get Lucky"}));
+    startActivity(new Intent("com.geecko.QuickLyric.getLyrics").putExtra("TAGS", new String[]{"Daft Punk", "Get Lucky"}));
