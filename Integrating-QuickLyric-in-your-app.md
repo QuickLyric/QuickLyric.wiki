@@ -17,6 +17,8 @@ Create a button. If QuickLyric is not installed, clicking the button should prom
 
 If it's not installed, prompt the user with a link to install QuickLyric. This link needs to be a Firebase link (or a F-Droid link if that's what you want to do). Please email me and I will give you one.
 
+## Opening QuickLyric from your app
+
 Next, simply create an intent:
 
 **Action:** com.geecko.QuickLyric.getLyrics
