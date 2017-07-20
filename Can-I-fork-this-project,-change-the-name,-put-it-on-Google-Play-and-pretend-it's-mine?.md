@@ -10,7 +10,7 @@ First, a thing or two about Open Source and the GPL license.
 
 Free Software does **not** mean "free as in beer". It does **not** mean you can just go on GitHub, find cool projects, take what you want, use it without permission and publish it under your own name.
 
-It means **"Free as in Speech"**, and QuickLyric is that: transparent to its users and welcoming contribution from fans all around the world. There **_are_** rules and you need to respect them.
+It means **"Free as in Speech"**, and QuickLyric is that: transparent to its users and welcoming contributions from fans all around the world. There **_are_** rules and you need to respect them.
 
 You can read the license [over here](https://github.com/QuickLyric/QuickLyric/blob/master/LICENSE.txt). Long story short, you need to:
 
